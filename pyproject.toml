@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "job_scheduler"
+version = "0.1.0"
+description = "Genetic Algorithm for 7-Job Single Machine Scheduling"
+authors = [
+    { name = "Sara", email = "sara@example.com" }
+]
+dependencies = [
+    "matplotlib",
+    "numpy"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

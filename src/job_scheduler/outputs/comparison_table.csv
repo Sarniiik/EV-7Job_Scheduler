@@ -1,0 +1,10 @@
+crossover,mutation,lowest_cost,mean_cost,mean_gap_pct,successes
+OX,Swap,1596,1612.0,1.0,2 / 3
+OX,Inversion,1596,1612.0,1.0,2 / 3
+OX,Scramble,1596,1596.0,0.0,3 / 3
+PMX,Swap,1596,1596.0,0.0,3 / 3
+PMX,Inversion,1596,1596.0,0.0,3 / 3
+PMX,Scramble,1596,1596.0,0.0,3 / 3
+CX,Swap,1596,1596.0,0.0,3 / 3
+CX,Inversion,1596,1612.0,1.0,2 / 3
+CX,Scramble,1596,1596.0,0.0,3 / 3
